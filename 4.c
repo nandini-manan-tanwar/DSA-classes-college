@@ -24,7 +24,7 @@ void insert()
         temp = head;
         while (temp->next != NULL)
             temp = temp->next;
-        temp->next = newnode;
+            temp->next = newnode;
     }
 }
 
@@ -32,12 +32,14 @@ void traverse()
 {
     struct node *temp = head;
 
-    if (head == NULL) {
+    if (head == NULL) 
+    {
         printf("List is empty\n");
         return;
     }
 
-    while (temp != NULL) {
+    while (temp != NULL)
+     {
         printf("%d -> ", temp->data);
         temp = temp->next;
     }
@@ -48,7 +50,8 @@ void delete()
 {
     struct node *temp;
 
-    if (head == NULL) {
+    if (head == NULL) 
+    {
         printf("List is empty\n");
         return;
     }
@@ -64,15 +67,20 @@ int main()
 {
     int choice;
 
-    while (1) {
+    while (1) 
+    {
         printf("\n1. Insertion\n2. Traversal\n3. Deletion\n4. Exit\n");
         printf("Enter choice: ");
         scanf("%d", &choice);
 
-        switch (choice) {
-            case 1: insert(); break;
-            case 2: traverse(); break;
-            case 3: delete(); break;
+        switch (choice) 
+        {
+            case 1: insert();
+             break;
+            case 2: traverse(); 
+            break;
+            case 3: delete();
+             break;
             case 4: exit(0);
             default: printf("Invalid choice\n");
         }

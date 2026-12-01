@@ -34,15 +34,18 @@ int main()
     high = n - 1;
     found = 0;
 
-    while (low <= high) {
+    while (low <= high) 
+    {
         mid = (low + high) / 2;
 
-        if (a[mid] == key) {
+        if (a[mid] == key) 
+        {
             printf("Binary Search: Found at position %d\n", mid + 1);
             found = 1;
             break;
         }
-        else if (key < a[mid]) {
+        else if (key < a[mid]) 
+        {
             high = mid - 1;
         }
         else {

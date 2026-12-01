@@ -8,17 +8,21 @@ struct node {
 
 struct node *head = NULL;
 
-void insert() {
+void insert() 
+{
     struct node *newnode, *temp;
     newnode = (struct node *)malloc(sizeof(struct node));
 
     printf("Enter data: ");
     scanf("%d", &newnode->data);
 
-    if (head == NULL) {
+    if (head == NULL) 
+    {
         head = newnode;
         newnode->next = head;
-    } else {
+    } 
+    else 
+    {
         temp = head;
         while (temp->next != head)
             temp = temp->next;
@@ -79,10 +83,14 @@ int main() {
         scanf("%d", &choice);
 
         switch (choice) {
-            case 1: insert(); break;
-            case 2: traverse(); break;
-            case 3: delete(); break;
-            case 4: exit(0);
+            case 1: insert(); 
+            break;
+            case 2: traverse(); 
+            break;
+            case 3: delete(); 
+            break;
+            case 4: 
+            exit(0);
             default: printf("Invalid choice\n");
         }
     }
